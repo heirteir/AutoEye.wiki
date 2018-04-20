@@ -1,0 +1,1 @@
+To use the AutoEye API all you have to do is create a Listener that listens for the AutoEyeInfractionEvent.
